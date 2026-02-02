@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rooms</title>
+    <link rel="icon" type="image/png" href="https://i.imgur.com/oiQK0U1.png">			
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Custom pattern for the right side */
+        .pattern-container {
+            position: relative;
+        }
+        .pattern-container::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 50px;
+            height: 100%;
+            background-image: url('https://www.transparenttextures.com/patterns/diagonal-striped-brick.png');
+            background-repeat: repeat-y;
+            opacity: 0.3;
+            z-index: 0;
+        }
+        .content {
+            position: relative;
+            z-index: 1;
+        }
+    </style>
+</head>
+<body class="bg-gray-100 font-sans">
+    <div class="min-h-screen bg-gradient-to-b from-blue-50 to-gray-100 flex flex-col pattern-container">
+        <header class="bg-blue-600 text-white p-4 shadow-lg">
+            <h1 class="text-3xl font-bold text-center">Rooms - Zefes</h1>
+        </header>
+        <main class="container mx-auto p-6 content">
+            <a href="https://Manst1.github.io/Allrooms/allrooms.html" class="absolute top-16 left-4 w-20 h-20 bg-green-300 rounded-full flex items-center justify-center text-gray-800 font-semibold text-sm hover:bg-green-400 transition transform hover:scale-105">
+                <span class="text-center">All<br>Rooms</span>
+            </a>
+            <div class="grid grid-cols-1 gap-12 max-w-lg mx-auto">
+                <div class="bg-white rounded-lg shadow-md overflow-hidden transform transition hover:scale-105 min-h-[120px] flex items-center p-5">
+                    <img src="https://i.imgur.com/MvoQQ2R.png" alt="Word 1" class="w-20 h-20 object-cover rounded">
+                    <div class="flex-1 flex flex-col items-end">
+                        <h2 class="text-xl font-semibold text-gray-800 mb-1"></h2>
+                        <a href="https://manst1.github.io/Kitchen/kitchen.html" class="mt-2 inline-block bg-blue-500 text-white px-4 py-2 rounded text-base hover:bg-blue-600 transition">Kitchen</a>
+                    </div>
+                </div>
+                <div class="bg-white rounded-lg shadow-md overflow-hidden transform transition hover:scale-105 min-h-[120px] flex items-center p-5">
+                    <img src="https://i.imgur.com/YArlBG6.png" alt="Word 2" class="w-20 h-20 object-cover rounded">
+                    <div class="flex-1 flex flex-col items-end">
+                        <h2 class="text-xl font-semibold text-gray-800 mb-1"></h2>
+                        <a href="https://manst1.github.io/Bathroom/bathroom.html" class="mt-2 inline-block bg-blue-500 text-white px-4 py-2 rounded text-base hover:bg-blue-600 transition">Bathroom</a>
+                    </div>
+                </div>
+				
+                <div class="bg-white rounded-lg shadow-md overflow-hidden transform transition hover:scale-105 min-h-[120px] flex items-center p-5">
+                    <img src="https://i.imgur.com/bRy7ac7.png" alt="Word 5" class="w-20 h-20 object-cover rounded">
+                    <div class="flex-1 flex flex-col items-end">
+                        <h2 class="text-xl font-semibold text-gray-800 mb-1"></h2>
+                        <a href="https://manst1.github.io/Workshop/workshop.html" class="mt-2 inline-block bg-blue-500 text-white px-4 py-2 rounded text-base hover:bg-blue-600 transition">Garden & Workshop</a>
+                    </div>
+                </div>				
+				
+                <div class="bg-white rounded-lg shadow-md overflow-hidden transform transition hover:scale-105 min-h-[120px] flex items-center p-5">
+                    <img src="https://i.imgur.com/eAe9NxN.png" alt="Word 3" class="w-20 h-20 object-cover rounded">
+                    <div class="flex-1 flex flex-col items-end">
+                        <h2 class="text-xl font-semibold text-gray-800 mb-1"></h2>
+                        <a href="https://manst1.github.io/Office/office.html" class="mt-2 inline-block bg-blue-500 text-white px-4 py-2 rounded text-base hover:bg-blue-600 transition">Office</a>
+                    </div>
+                </div>
+
+            </div>
+        </main>
+    </div>
+    <script>
+        // Basic error logging to help diagnose issues
+        window.onload = function() {
+            console.log("Page loaded successfully");
+            if (!document.querySelector('.grid')) {
+                console.error("Grid container not found - check HTML structure");
+            }
+        };
+    </script>
+</body>
+</html>
